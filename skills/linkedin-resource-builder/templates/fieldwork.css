@@ -1,0 +1,18 @@
+/* Fieldwork: optional workbook skin */
+:root{--paper:#fffefa;--ink:#132937;--accent:#00685f;--heading:Arial,sans-serif;--body:"Segoe UI",Arial,sans-serif}
+section{position:relative;padding:16mm 17mm 19mm;border-top:4mm solid var(--accent);font-size:12.5pt;line-height:1.4}
+header{display:flex;justify-content:space-between;font:bold 11pt Arial;letter-spacing:1.4px;text-transform:uppercase;border-bottom:1px solid #95b4ae}
+header:after{content:"FIELDWORK   /   01";color:var(--ink)}
+section+section header:after{content:"FIELDWORK   /   02"}
+h1{font:900 39pt/1.02 Arial;letter-spacing:-2.2px;margin:10mm 0 6mm;max-width:145mm}
+h1:after{content:"";display:block;background:#ff956e;width:24mm;height:2mm;margin-top:6mm}
+h2{border:0;margin:7mm 0 2mm;padding:0;font:bold 18pt Arial;letter-spacing:-.5px}
+p{margin:2mm 0 4mm}
+dl{display:grid;grid-template-columns:34% 66%;background:#e4f3ee;padding:2mm 5mm;border-radius:3mm}
+dt,dd{margin:0;padding:3.8mm 1mm;border-bottom:1px solid #bbd9d2}
+dt{color:var(--accent)}dt:last-of-type,dd:last-child{border:0}
+section:first-of-type p:last-child{border-left:4px solid #ff956e;background:#fff0e6;padding:4mm}
+label{font-weight:650;margin:4mm 0}
+textarea{border:1px solid #82aba3;border-radius:2mm;background:#f2f9f6;margin-top:1mm;font-weight:400}
+input{accent-color:var(--accent)}
+@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

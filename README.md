@@ -12,7 +12,20 @@ By Tomide Williams. Five complementary AI agent skills for researching, planning
 | [Content Designer](skills/linkedin-content-designer/SKILL.md) | Uses your design system, fonts and colours to create carousels, infographics and supporting visuals. |
 | [Resource Builder](skills/linkedin-resource-builder/SKILL.md) | Builds useful guides, ebooks, templates, spreadsheets and resource kits to accompany your content. |
 
-Copy the complete skill folders, including templates and references. Open [the theme picker](skills/linkedin-content-designer/templates/choose.html) locally to compare Clay, Signal, Folio, Bloom and Grid. Start a download with the [editable workbook](skills/linkedin-resource-builder/templates/workbook.html). Both skills include an optional local PNG and PDF exporter.
+Copy the complete skill folders, including templates and references. Open [the theme picker](skills/linkedin-content-designer/templates/choose.html) locally to compare Clay, Signal, Folio, Bloom and Grid. Both skills include an optional local PNG and PDF exporter.
+
+## Choose a workbook
+
+The [Resource Builder](skills/linkedin-resource-builder/SKILL.md) includes two editable A4 workbooks. Each pairs a worked example with a blank worksheet. Download the whole skill folder and open the HTML locally. GitHub displays the source code.
+
+| Style | Best for | Files |
+|---|---|---|
+| Fieldwork | Practical exercises, project handoffs and checklists | [Preview](skills/linkedin-resource-builder/fieldwork.png) · [Template](skills/linkedin-resource-builder/templates/fieldwork.html) · [Styles](skills/linkedin-resource-builder/templates/fieldwork.css) |
+| Clay | Reading guides and reflective exercises | [Template](skills/linkedin-resource-builder/templates/workbook.html) |
+
+![Fieldwork example and blank worksheet](skills/linkedin-resource-builder/fieldwork.png)
+
+Keep Fieldwork’s HTML and CSS together. In the skill folder, run `node render.cjs fieldwork` for Fieldwork or `node render.cjs` for Clay after following the [export setup](skills/linkedin-resource-builder/SKILL.md#optional-local-export). To save answers typed in the browser, use Print → Save as PDF before closing.
 
 ## How the team works
 
@@ -48,7 +61,7 @@ Clone this repository. Copy the folders under skills/ into .claude/skills/ for C
 
 ## Try these prompts
 - Show me the five design themes, then turn this brief into a three-page carousel using Folio.
-- Create a printable workbook with one completed example and a blank worksheet.
+- Use Fieldwork to create a printable workbook with one completed example and a blank worksheet.
 - Turn this approved post into a carousel using my brand guidelines.
 - Build a practical downloadable checklist from this approved content brief.
 - Turn approved research into a balanced 30-day LinkedIn calendar with formats, dates and dependencies.

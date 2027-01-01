@@ -5,11 +5,14 @@ const fs = require('node:fs');
 const { pathToFileURL } = require('node:url');
 
 async function main() {
+  const style = process.argv[2] || "clay";
+  if (!["clay","fieldwork"].includes(style)) throw Error("Choose clay or fieldwork");
+  const template = style === "fieldwork" ? "fieldwork.html" : "workbook.html";
   const browser = await chromium.launch(process.env.CHROME_CHANNEL ? {channel:process.env.CHROME_CHANNEL} : {});
   try {
     const page = await browser.newPage({viewport:{width:1080,height:1350}});
     await page.route('**/*', route => route.request().url().startsWith('file:') ? route.continue() : route.abort());
-    await page.goto(pathToFileURL(path.join(__dirname,'templates','workbook.html')).href);
+    await page.goto(pathToFileURL(path.join(__dirname,'templates',template)).href);
     await page.evaluate(() => document.fonts.ready);
     const pages = page.locator('section');
     const count = await pages.count();

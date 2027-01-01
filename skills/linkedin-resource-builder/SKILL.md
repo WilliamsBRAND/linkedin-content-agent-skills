@@ -16,8 +16,11 @@ Read the post or brief and identify the exact promise to the reader. A post offe
 6. Render and inspect every page for clipped text, orphan headings, split tables and blank sheets. Verify text selection and link destinations in the PDF. Keep the editable version alongside it. Report any checks you could not perform.
 7. Return the local files, a short description of what is included and any source limitations. Do not upload, publish, change permissions or send messages without explicit approval.
 
-## Visual defaults
+## Choose the workbook
+Use [Fieldwork](templates/fieldwork.html) for structured exercises with a comparison table and shaded fields. Keep [its stylesheet](templates/fieldwork.css) beside the HTML. See the [two-page preview](fieldwork.png). For a softer editorial layout use [Clay](templates/workbook.html). Respect the requested style and edit the corresponding file.
+
+## Clay defaults
 Use warm ivory paper, dark ink, terracotta accents, serif headlines and a plain sans serif body. Keep one strong focal point per page. These independent starter styles are replaceable. Use the creator’s approved brand when supplied. Never imply vendor affiliation.
 
 ## Optional local export
-Copy the entire skill to a private working folder before editing templates/workbook.html. The HTML works directly in a browser. For automatic PNG and PDF export, use Node.js with Playwright in the working copy. Install with `npm install playwright` and `npx playwright install chromium` if needed and authorised, then run `node render.cjs`. Each run creates a new export folder. Use local assets only. Inspect the result, including page count. Edit the HTML for prefilled answers. The exporter cannot see unsaved browser entries.
+Copy the entire skill to a private working folder before editing the selected template. The HTML works directly in a browser. For automatic PNG and PDF export, use Node.js with Playwright in the working copy. Install with `npm install playwright` and `npx playwright install chromium` if needed and authorised, then run `node render.cjs fieldwork` for Fieldwork or `node render.cjs` for Clay. Each run creates a new export folder. Use local assets only. Inspect the result, including page count. Edit the HTML for prefilled answers. The exporter cannot see unsaved browser entries.

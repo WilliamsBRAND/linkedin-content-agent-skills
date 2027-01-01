@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Project handoff workbook</title>
+<style>
+:root{--paper:#fcf8f0;--ink:#2c2824;--accent:#9f432b;--heading:Georgia,serif;--body:Arial,sans-serif}
+*{box-sizing:border-box}body{background:#e8dfd2;margin:0;font:13pt/1.5 var(--body);color:var(--ink)}
+section{background:var(--paper);width:210mm;min-height:297mm;padding:20mm;margin:auto;break-after:page}
+section:last-child{break-after:auto}
+h1{font:32pt var(--heading);margin:12mm 0 5mm}
+header,h2{font:bold 15pt var(--body);color:var(--accent);border-bottom:2px solid;padding-bottom:3mm}
+h2{margin-top:10mm}dt{font-weight:bold}dd{margin:0 0 4mm}
+label{display:block;margin:4mm 0}textarea{display:block;width:100%;font:inherit;color:inherit;padding:2mm;resize:vertical;border:1px solid var(--accent)}
+@page{size:A4;margin:0}
+@media print{textarea{resize:none}section{min-height:296mm}}
+</style><link rel="stylesheet" href="fieldwork.css">
+<body>
+<section>
+<header>01 / Worked example</header>
+<h1>Hand over a client request</h1>
+<p>Use this workbook to agree on an action, an owner and a deadline. Bring the latest project file and confirm who can approve it.</p>
+<h2>Start with a vague request</h2>
+<p>“Can someone send the quote soon?”</p>
+<dl><dt>Action and owner</dt><dd>Mina will email the revised quote to the client.</dd>
+<dt>Deadline</dt><dd>Tuesday at noon, London time.</dd>
+<dt>Dependency</dt><dd>The account lead must approve the revised pricing first.</dd>
+<dt>Evidence of completion</dt><dd>Mina will link the sent email in the project record.</dd></dl>
+<h2>Write the handoff</h2>
+<p>Mina, please send the revised quote by Tuesday at noon, London time. Check with the account lead before sending. Link the sent email in the project record.</p>
+<p>If approval is delayed, tell the account lead which deadline is at risk and agree on a new time.</p>
+</section>
+<section>
+<header>02 / Reusable worksheet</header>
+<h1>Write your own handoff</h1>
+<p>Use one sheet per request. Print or save as PDF before closing. Your answers are not automatically saved.</p>
+<label>Who owns the task, and what will they deliver?<textarea rows="2"></textarea></label>
+<label>When is it due? Include the time zone.<textarea rows="2"></textarea></label>
+<label>Which file or approval is needed first?<textarea rows="2"></textarea></label>
+<label>Where will you record completion?<textarea rows="2"></textarea></label>
+<label>Write the message you will send.<textarea rows="3"></textarea></label>
+<label><input type="checkbox"> The owner confirmed the deadline.</label>
+<label><input type="checkbox"> The owner has access to the right file.</label>
+</section></body></html>
