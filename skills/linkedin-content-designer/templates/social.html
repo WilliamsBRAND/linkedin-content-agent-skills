@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Project handoff · editable social pages</title>
+<style>
+/* Substitute your own brand settings here. */
+:root{--paper:#fcf8f0;--ink:#2c2824;--accent:#9f432b;--heading:Georgia,serif;--body:Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#e8dfd2;color:var(--ink);font:40px/1.35 var(--body)}
+.page{width:1080px;height:1350px;padding:80px;background:var(--paper);margin:auto;display:flex;flex-direction:column;break-after:page}
+.page:last-child{break-after:auto}
+header,footer{font:bold 29px var(--body);color:var(--accent);letter-spacing:2px;text-transform:uppercase}
+h1{font:normal 96px/1.04 var(--heading);margin:66px 0 40px;letter-spacing:-3px}
+dl{margin:20px 0}dt{border-top:3px solid var(--accent);padding-top:24px;font-weight:bold;color:var(--accent)}
+dd{margin:6px 0 34px}blockquote{background:var(--accent);color:white;margin:30px 0;border-radius:24px;padding:48px;font:54px/1.25 var(--heading)}
+footer{margin-top:auto;border-top:2px solid;padding-top:22px}
+@page{size:1080px 1350px;margin:0}
+@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<link rel="stylesheet" href="themes.css">
+<body data-theme="clay">
+<script>
+const selected = new URLSearchParams(location.search).get('theme');
+if (['clay','signal','folio','bloom','grid'].includes(selected)) document.body.dataset.theme = selected;
+</script>
+<section class="page">
+<header>Project handoffs / Field guide</header>
+<h1>Three details that make a handoff clear</h1>
+<dl><dt>Action</dt><dd>Send the revised quote to the client.</dd>
+<dt>Owner</dt><dd>Mina will send it.</dd>
+<dt>Deadline</dt><dd>Tuesday at noon, London time.</dd></dl>
+<footer>Example / Client proposal</footer>
+</section>
+<section class="page">
+<header>Project handoffs / Before and after</header>
+<h1>What would you change?</h1>
+<p>“Can someone get this out soon?”</p>
+<blockquote>“Mina, please send the revised quote to the client by noon on Tuesday, London time.”</blockquote>
+<p>The recipient knows what to send and when. Add the file link before sending.</p>
+<footer>Example / A clearer request</footer>
+</section>
+<section class="page">
+<header>Project handoffs / Copy this</header>
+<h1>Try it on your next handoff</h1>
+<blockquote>[Owner], please [action] by [date, time and time zone]. Here is [file link].</blockquote>
+<p>Ask the owner to confirm the deadline and flag anything blocking the work.</p>
+<footer>Save this for your next project</footer>
+</section></body></html>

@@ -1,0 +1,37 @@
+/* Independent styles. Set data-theme on body. Base typography and page size live in social.html. */
+body[data-theme="clay"] { --paper:#fcf8f0; --ink:#2c2824; --accent:#9f432b }
+[data-theme="clay"] header::before {content:"";display:inline-block;width:26px;height:26px;background:var(--accent);border-radius:50%;margin-right:18px}
+[data-theme="clay"] blockquote{border-radius:75px 8px 75px 8px}
+
+body[data-theme="signal"] {--paper:#111927;--ink:#f4f7ff;--accent:#b4f56d;--heading:Arial,sans-serif;--body:Arial,sans-serif}
+[data-theme="signal"] .page {background:linear-gradient(120deg,#1a2b41,transparent 60%),var(--paper);border-top:20px solid var(--accent)}
+[data-theme="signal"] h1 {font-size:84px;font-weight:900;letter-spacing:-4px}
+[data-theme="signal"] dl {counter-reset:point}
+[data-theme="signal"] dt {counter-increment:point;border-color:#435063}
+[data-theme="signal"] dt::before {content:counter(point,decimal-leading-zero);font:32px monospace;margin-right:30px}
+[data-theme="signal"] dd {margin-left:72px}
+[data-theme="signal"] blockquote {color:var(--paper);font-weight:bold;border-radius:0;font-size:50px}
+
+body[data-theme="folio"] {--paper:#fff;--ink:#141414;--accent:#173b8b;--heading:"Times New Roman",serif;--body:Georgia,serif}
+[data-theme="folio"] header {border-block:4px double;padding:20px 0;text-align:center}
+[data-theme="folio"] h1 {font-size:92px;font-style:italic;text-align:center}
+[data-theme="folio"] dl {display:grid;grid-template-columns:30% 70%;font-size:37px}
+[data-theme="folio"] dt,[data-theme="folio"] dd {border-top:2px solid #aaa;margin:0;padding:22px 0}
+[data-theme="folio"] blockquote {background:none;color:var(--accent);border-left:8px solid;border-radius:0;font-style:italic;padding:20px 36px}
+
+body[data-theme="bloom"] {--paper:#fff2f5;--ink:#34174b;--accent:#782769;--heading:"Trebuchet MS",Arial,sans-serif}
+[data-theme="bloom"] .page {background:radial-gradient(circle at 96% 0,#ffcb8d 0 118px,transparent 119px),var(--paper)}
+[data-theme="bloom"] header {background:#eddbff;padding:15px 32px;align-self:flex-start;border-radius:60px;font-size:25px}
+[data-theme="bloom"] h1 {font-size:82px;letter-spacing:-4px;font-weight:800}
+[data-theme="bloom"] dt {background:white;border:0;border-radius:28px 28px 0 0;padding:16px 30px 0}
+[data-theme="bloom"] dd {background:white;border-radius:0 0 28px 28px;margin:0 0 15px;padding:0 30px 20px;font-size:36px}
+[data-theme="bloom"] blockquote {border-radius:48px;box-shadow:10px 10px #ffcb8d;font-size:48px}
+
+body[data-theme="grid"] {--paper:#f4f8fa;--ink:#0c3036;--accent:#00665f;--heading:Arial,sans-serif;--body:Arial,sans-serif}
+[data-theme="grid"] .page {background-image:linear-gradient(#00665f0d 1px,transparent 1px),linear-gradient(90deg,#00665f0d 1px,transparent 1px);background-size:40px 40px;border-left:28px solid var(--accent)}
+[data-theme="grid"] header,[data-theme="grid"] footer,[data-theme="grid"] dt {font-family:monospace}
+[data-theme="grid"] h1 {font-size:80px;font-weight:800;letter-spacing:-3px}
+[data-theme="grid"] dl {display:grid;grid-template-columns:31% 69%;border:2px solid var(--accent);font-size:36px}
+[data-theme="grid"] dt,[data-theme="grid"] dd {margin:0;padding:26px 20px;border:1px solid var(--accent);background:white}
+[data-theme="grid"] dt {background:#d4efe8}
+[data-theme="grid"] blockquote {border-radius:0;font-family:monospace;font-size:45px}
